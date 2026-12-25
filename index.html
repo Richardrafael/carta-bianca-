@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Árvore de Natal de Vocês — Bianca &amp; Richard</title>
+  <meta name="description" content="Cada enfeite guarda uma lembrança de vocês dois. Abra e veja a árvore de Natal de Bianca e Richard.">
+  <!--
+    Prévia do link no WhatsApp / redes sociais (Open Graph).
+    Depois de subir na Vercel, troque o og:image abaixo pela URL completa do seu deploy:
+    https://SEU-SITE.vercel.app/images/og-preview.jpg
+  -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Feliz Natal, Bianca &amp; Richard">
+  <meta property="og:description" content="Cada enfeite guarda uma lembrança de vocês dois. Abra e veja a nossa árvore de Natal.">
+  <meta property="og:image" content="images/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Feliz Natal, Bianca &amp; Richard">
+  <meta name="twitter:description" content="Cada enfeite guarda uma lembrança de vocês dois. Abra e veja a nossa árvore de Natal.">
+  <meta name="twitter:image" content="images/og-preview.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--
+    =========================================================================
+    CONTROLES DE ESTADO (100% HTML + CSS PURO — SEM JAVASCRIPT)
+    Troque as fotos em images/foto-1.jpg .. foto-8.jpg pelas fotos reais de vocês.
+    Casal: Bianca & Richard | Início do namoro: 13/06/2026
+    =========================================================================
+  -->
+  <input type="radio" name="modal" id="modal-none" class="state-input" checked>
+
+  <!-- 14 Bolas / Lembranças -->
+  <input type="radio" name="modal" id="modal-bola-1" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-2" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-3" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-4" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-5" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-6" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-7" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-8" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-9" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-10" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-11" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-12" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-13" class="state-input">
+  <input type="radio" name="modal" id="modal-bola-14" class="state-input">
+
+  <!-- 3 Presentes / Vales -->
+  <input type="radio" name="modal" id="modal-vale-1" class="state-input">
+  <input type="radio" name="modal" id="modal-vale-2" class="state-input">
+  <input type="radio" name="modal" id="modal-vale-3" class="state-input">
+
+  <!-- Estrela (Contador) e Carta -->
+  <input type="radio" name="modal" id="modal-estrela" class="state-input">
+  <input type="radio" name="modal" id="modal-carta" class="state-input">
+
+  <!-- Modos visuais da árvore (Dia/Noite e Fotos nas bolas) -->
+  <input type="checkbox" id="toggle-noite" class="state-input">
+  <input type="checkbox" id="toggle-fotos" class="state-input">
+
+  <!--
+    =========================================================================
+    CENA PRINCIPAL — CÉU, NEVE, MONTANHAS E ÁRVORE DE NATAL EM AQUARELA
+    =========================================================================
+  -->
+  <main class="scene">
+
+    <!-- Cenários pintados em aquarela (Dia e Noite estrelada com transição suave) -->
+    <div class="sky-layer" aria-hidden="true">
+      <div class="bg-painting bg-day"></div>
+      <div class="bg-painting bg-night"></div>
+      <div class="night-stars">
+        <span class="st" style="top:6%;left:12%;width:2px;height:2px;animation-delay:0s;"></span>
+        <span class="st" style="top:11%;left:28%;width:3px;height:3px;animation-delay:.7s;"></span>
+        <span class="st" style="top:7%;left:45%;width:2px;height:2px;animation-delay:1.4s;"></span>
+        <span class="st" style="top:15%;left:63%;width:2.5px;height:2.5px;animation-delay:.3s;"></span>
+        <span class="st" style="top:9%;left:78%;width:3px;height:3px;animation-delay:1.9s;"></span>
+        <span class="st" style="top:18%;left:88%;width:2px;height:2px;animation-delay:1.1s;"></span>
+        <span class="st" style="top:24%;left:18%;width:2px;height:2px;animation-delay:.5s;"></span>
+        <span class="st" style="top:22%;left:82%;width:2px;height:2px;animation-delay:2.2s;"></span>
+        <span class="st" style="top:30%;left:9%;width:2.5px;height:2.5px;animation-delay:.9s;"></span>
+        <span class="st" style="top:28%;left:92%;width:2px;height:2px;animation-delay:1.6s;"></span>
+        <span class="st" style="top:4%;left:69%;width:2px;height:2px;animation-delay:.2s;"></span>
+        <span class="st" style="top:19%;left:7%;width:1.8px;height:1.8px;animation-delay:2.5s;"></span>
+        <span class="st" style="top:35%;left:22%;width:1.8px;height:1.8px;animation-delay:1.2s;"></span>
+        <span class="st" style="top:33%;left:76%;width:1.8px;height:1.8px;animation-delay:.8s;"></span>
+        <span class="st" style="top:14%;left:38%;width:1.8px;height:1.8px;animation-delay:2s;"></span>
+        <span class="st" style="top:12%;left:54%;width:2px;height:2px;animation-delay:1.5s;"></span>
+      </div>
+    </div>
+
+    <!-- Camadas de neve bokeh suave caindo -->
+    <div class="snow-layer snow-back" aria-hidden="true"></div>
+    <div class="snow-layer snow-mid" aria-hidden="true"></div>
+    <div class="snow-layer snow-front" aria-hidden="true"></div>
+
+    <!-- Barra superior discreta com controles de cena -->
+    <header class="top-controls">
+      <div class="couple-badge">Bianca &amp; Richard</div>
+      <div class="control-pills">
+        <label for="toggle-noite" class="pill-btn" title="Alternar entre céu de inverno e noite estrelada">
+          <span class="label-to-night">✦ Noite</span>
+          <span class="label-to-day">☀ Dia</span>
+        </label>
+        <label for="toggle-fotos" class="pill-btn" title="Mostrar ou esconder as fotos nas bolas da árvore">
+          <span class="label-show-photos">◉ Fotos na árvore</span>
+          <span class="label-hide-photos">○ Bolas pintadas</span>
+        </label>
+        <button type="button" id="music-toggle" class="pill-btn music-btn" aria-label="Tocar ou pausar música de fundo" aria-pressed="false" title="Música de fundo">
+          <span class="music-icon" aria-hidden="true">♪</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Palco central da árvore -->
+    <div class="tree-stage">
+
+      <!--
+        ÁRVORE DE NATAL BOTÂNICA EM AQUARELA (PNG transparente + luzinhas SVG cintilantes)
+      -->
+      <div class="tree-ground-shadow" aria-hidden="true"></div>
+      <img src="images/tree.png" alt="Árvore de Natal em aquarela com guirlandas e luzinhas" class="tree-art">
+
+      <svg class="tree-lights-overlay" viewBox="0 0 480 670" aria-hidden="true">
+        <defs>
+          <radialGradient id="lightHalo" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fffbe0" stop-opacity="1"/>
+            <stop offset="30%" stop-color="#ffd966" stop-opacity="0.78"/>
+            <stop offset="68%" stop-color="#f2ae34" stop-opacity="0.28"/>
+            <stop offset="100%" stop-color="#f2ae34" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="starAura" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#fff7cc" stop-opacity="0.92"/>
+            <stop offset="45%" stop-color="#f5c954" stop-opacity="0.38"/>
+            <stop offset="100%" stop-color="#f5c954" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+
+        <!-- Aura quente da estrela no topo -->
+        <circle cx="240" cy="54" r="58" fill="url(#starAura)" class="star-aura"/>
+
+        <!-- Luzinhas quentes douradas alinhadas sobre as 5 guirlandas da árvore -->
+        <g class="fairy-lights">
+          <!-- Guirlanda 1: (203,171) -> (240,194) -> (277,168) -->
+          <g class="tw2"><circle cx="238" cy="112" r="11" fill="url(#lightHalo)"/><circle cx="238" cy="112" r="2.7" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="222" cy="140" r="10" fill="url(#lightHalo)"/><circle cx="222" cy="140" r="2.5" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="256" cy="138" r="10" fill="url(#lightHalo)"/><circle cx="256" cy="138" r="2.5" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="206" cy="171" r="11" fill="url(#lightHalo)"/><circle cx="206" cy="171" r="2.8" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="228" cy="180" r="12" fill="url(#lightHalo)"/><circle cx="228" cy="180" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="252" cy="179" r="11" fill="url(#lightHalo)"/><circle cx="252" cy="179" r="2.8" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="274" cy="169" r="12" fill="url(#lightHalo)"/><circle cx="274" cy="169" r="2.9" fill="#fffbe6"/></g>
+
+          <!-- Guirlanda 2: (174,243) -> (239,274) -> (306,239) -->
+          <g class="tw3"><circle cx="176" cy="243" r="12" fill="url(#lightHalo)"/><circle cx="176" cy="243" r="3" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="206" cy="253" r="13" fill="url(#lightHalo)"/><circle cx="206" cy="253" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="238" cy="257" r="12" fill="url(#lightHalo)"/><circle cx="238" cy="257" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="272" cy="253" r="13" fill="url(#lightHalo)"/><circle cx="272" cy="253" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="304" cy="240" r="11" fill="url(#lightHalo)"/><circle cx="304" cy="240" r="2.8" fill="#fffbe6"/></g>
+
+          <!-- Guirlanda 3: (145,317) -> (240,353) -> (335,313) -->
+          <g class="tw4"><circle cx="148" cy="317" r="12" fill="url(#lightHalo)"/><circle cx="148" cy="317" r="3" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="178" cy="326" r="12" fill="url(#lightHalo)"/><circle cx="178" cy="326" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="212" cy="333" r="13" fill="url(#lightHalo)"/><circle cx="212" cy="333" r="3.2" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="246" cy="334" r="12" fill="url(#lightHalo)"/><circle cx="246" cy="334" r="3" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="280" cy="329" r="13" fill="url(#lightHalo)"/><circle cx="280" cy="329" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="312" cy="320" r="12" fill="url(#lightHalo)"/><circle cx="312" cy="320" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="334" cy="313" r="11" fill="url(#lightHalo)"/><circle cx="334" cy="313" r="2.7" fill="#fffbe6"/></g>
+
+          <!-- Guirlanda 4: (118,391) -> (241,434) -> (362,387) -->
+          <g class="tw2"><circle cx="122" cy="392" r="13" fill="url(#lightHalo)"/><circle cx="122" cy="392" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="156" cy="402" r="12" fill="url(#lightHalo)"/><circle cx="156" cy="402" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="192" cy="409" r="14" fill="url(#lightHalo)"/><circle cx="192" cy="409" r="3.3" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="230" cy="412" r="12" fill="url(#lightHalo)"/><circle cx="230" cy="412" r="3" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="268" cy="410" r="13" fill="url(#lightHalo)"/><circle cx="268" cy="410" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="308" cy="402" r="12" fill="url(#lightHalo)"/><circle cx="308" cy="402" r="3" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="348" cy="391" r="12" fill="url(#lightHalo)"/><circle cx="348" cy="391" r="3" fill="#fffbe6"/></g>
+
+          <!-- Guirlanda 5: (93,466) -> (241,513) -> (388,462) -->
+          <g class="tw3"><circle cx="96" cy="467" r="13" fill="url(#lightHalo)"/><circle cx="96" cy="467" r="3.2" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="136" cy="479" r="12" fill="url(#lightHalo)"/><circle cx="136" cy="479" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="176" cy="486" r="14" fill="url(#lightHalo)"/><circle cx="176" cy="486" r="3.3" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="218" cy="489" r="13" fill="url(#lightHalo)"/><circle cx="218" cy="489" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="260" cy="489" r="13" fill="url(#lightHalo)"/><circle cx="260" cy="489" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="302" cy="484" r="12" fill="url(#lightHalo)"/><circle cx="302" cy="484" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="344" cy="476" r="13" fill="url(#lightHalo)"/><circle cx="344" cy="476" r="3.1" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="384" cy="464" r="12" fill="url(#lightHalo)"/><circle cx="384" cy="464" r="2.9" fill="#fffbe6"/></g>
+
+          <!-- Pontos aconchegantes extras na saia baixa -->
+          <g class="tw1"><circle cx="110" cy="542" r="11" fill="url(#lightHalo)"/><circle cx="110" cy="542" r="2.7" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="164" cy="554" r="12" fill="url(#lightHalo)"/><circle cx="164" cy="554" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="296" cy="552" r="12" fill="url(#lightHalo)"/><circle cx="296" cy="552" r="2.9" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="364" cy="540" r="11" fill="url(#lightHalo)"/><circle cx="364" cy="540" r="2.7" fill="#fffbe6"/></g>
+          <g class="tw3"><circle cx="240" cy="214" r="10" fill="url(#lightHalo)"/><circle cx="240" cy="214" r="2.5" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="192" cy="290" r="11" fill="url(#lightHalo)"/><circle cx="192" cy="290" r="2.6" fill="#fffbe6"/></g>
+          <g class="tw2"><circle cx="290" cy="286" r="11" fill="url(#lightHalo)"/><circle cx="290" cy="286" r="2.6" fill="#fffbe6"/></g>
+          <g class="tw4"><circle cx="156" cy="442" r="11" fill="url(#lightHalo)"/><circle cx="156" cy="442" r="2.6" fill="#fffbe6"/></g>
+          <g class="tw1"><circle cx="332" cy="438" r="11" fill="url(#lightHalo)"/><circle cx="332" cy="438" r="2.6" fill="#fffbe6"/></g>
+        </g>
+      </svg>
+
+      <!-- ESTRELA DOURADA EM AQUARELA (abre o contador e a carta) -->
+      <label for="modal-estrela" class="tree-star" title="Toque na estrela para ver nosso tempo juntos e a carta">
+        <img src="images/star.png" alt="Estrela de Natal em aquarela">
+        <span class="hotspot-hint">Nossa estrela</span>
+      </label>
+
+      <!-- 14 BOLAS INTERATIVAS NA ÁRVORE (fotos reais de Bianca & Richard: images/foto-1.jpg .. foto-14.jpg) -->
+      <label for="modal-bola-1" class="bauble bauble-1 b-ruby" title="13 de junho">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-1.jpg" alt="13 de junho" class="bauble-mini-photo pos-top">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-2" class="bauble bauble-2 b-slate" title="Casa da Tia Simone">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <span class="b-band"></span>
+          <img src="images/foto-2.jpg" alt="Casa da Tia Simone" class="bauble-mini-photo pos-tia-simone">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-3" class="bauble bauble-3 b-blush" title="Nosso primeiro papo">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-3.jpg" alt="Nosso primeiro papo" class="bauble-mini-photo pos-top">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-4" class="bauble bauble-4 b-pearl" title="A cama de solteiro">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-4.jpg" alt="A cama de solteiro" class="bauble-mini-photo">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-5" class="bauble bauble-5 b-plum" title="Noite no parque">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-5.jpg" alt="Noite no parque" class="bauble-mini-photo pos-low">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-6" class="bauble bauble-6 b-emerald" title="Seu cuidado comigo">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-6.jpg" alt="Seu cuidado comigo" class="bauble-mini-photo">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-7" class="bauble bauble-7 b-gold" title="Limpeza de pele">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-7.jpg" alt="Limpeza de pele" class="bauble-mini-photo pos-limpeza">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-8" class="bauble bauble-8 b-crimson" title="Spa particular">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-8.jpg" alt="Spa particular" class="bauble-mini-photo">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-9" class="bauble bauble-9 b-teal" title="Pedra do Baú &amp; cachoeira">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-9.jpg" alt="Pedra do Baú e cachoeira" class="bauble-mini-photo pos-bau">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-10" class="bauble bauble-10 b-copper" title="Primeira banheira">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-10.jpg" alt="Primeira banheira" class="bauble-mini-photo pos-banheira">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-11" class="bauble bauble-11 b-indigo" title="O pedido de namoro">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-11.jpg" alt="O pedido de namoro" class="bauble-mini-photo pos-top">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-12" class="bauble bauble-12 b-rosegold" title="Campos do Jordão">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-12.jpg" alt="Campos do Jordão" class="bauble-mini-photo pos-low">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-13" class="bauble bauble-13 b-forest" title="Nosso lugar">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-13.jpg" alt="Nosso lugar" class="bauble-mini-photo pos-low">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <label for="modal-bola-14" class="bauble bauble-14 b-berry" title="O seu sorriso">
+        <span class="b-cap"></span>
+        <span class="b-sphere">
+          <img src="images/foto-14.jpg" alt="O seu sorriso" class="bauble-mini-photo pos-top">
+          <span class="b-gloss"></span>
+        </span>
+      </label>
+
+      <!-- 3 PRESENTES INTERATIVOS EM AQUARELA SOB A ÁRVORE -->
+      <div class="gifts-row">
+        <label for="modal-vale-1" class="gift gift-1" title="Abrir presente 1 — 2 ingressos de cinema">
+          <img src="images/gift-1.png" alt="Presente creme com laço vermelho">
+        </label>
+
+        <label for="modal-vale-2" class="gift gift-2" title="Abrir presente 2 — Macarrão com carne moída">
+          <img src="images/gift-2.png" alt="Presente azul com laço vermelho">
+        </label>
+
+        <label for="modal-vale-3" class="gift gift-3" title="Abrir presente 3 — Uma massagem">
+          <img src="images/gift-3.png" alt="Presente vermelho com laço dourado">
+        </label>
+      </div>
+
+    </div><!-- /.tree-stage -->
+
+    <!-- Rodapé discreto de instrução -->
+    <footer class="scene-footer">
+      <div class="hint-pill">Toque na estrela, nas bolas e nos presentes</div>
+    </footer>
+
+  </main><!-- /.scene -->
+
+  <!--
+    =========================================================================
+    CAMADA DE MODAIS (BOLAS, VALES, ESTRELA/CONTADOR E CARTA DE NATAL)
+    =========================================================================
+  -->
+  <div class="modals" role="dialog" aria-live="polite">
+
+    <!-- Fundo desfocado clicável para fechar -->
+    <label for="modal-none" class="modal-backdrop" aria-label="Fechar janela"></label>
+    <!-- Botão circular branco × no topo direito -->
+    <label for="modal-none" class="modal-close" aria-label="Fechar">×</label>
+
+    <!--
+      =======================================================================
+      MODAIS DAS 14 BOLAS / LEMBRANÇAS (efeito 3D flip: bola → foto circular)
+      =======================================================================
+    -->
+
+    <!-- Bola 1 -->
+    <section class="modal-panel modal-ornament modal-bola-1">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-ruby">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-ruby">
+            <img src="images/foto-1.jpg" alt="13 de junho" class="pos-top">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>13 de junho</span></h2>
+        <p>Quem diria que em um dia de estreia do Brasil na Copa, num 1 a 1 com Marrocos, eu encontraria o amor da minha vida? No começo a gente mal se olhou — eu era mil vezes mais tímido —, mas o destino já sabia o que estava fazendo.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-14" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">1 / 14</span>
+        <label for="modal-bola-2" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 2 -->
+    <section class="modal-panel modal-ornament modal-bola-2">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-slate">
+            <span class="front-band"></span>
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-slate">
+            <img src="images/foto-2.jpg" alt="Casa da Tia Simone" class="pos-tia-simone">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Casa da Tia Simone</span></h2>
+        <p>Depois de uma conversa boa sobre Carnaval, livros e viagens, criei coragem e te pedi um beijo ali mesmo, dentro da casa da Tia Simone. Melhor decisão da minha vida — depois daquele dia a gente nunca mais se desgrudou.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-1" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">2 / 14</span>
+        <label for="modal-bola-3" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 3 -->
+    <section class="modal-panel modal-ornament modal-bola-3">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-blush">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-blush">
+            <img src="images/foto-3.jpg" alt="Nosso primeiro papo" class="pos-top">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Nosso primeiro papo</span></h2>
+        <p>Quando a conversa finalmente engrenou, o tempo sumiu. Falamos do Carnaval, dos livros que você estava lendo, das suas viagens… e eu já fiquei completamente encantado pelo seu jeito.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-2" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">3 / 14</span>
+        <label for="modal-bola-4" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 4 -->
+    <section class="modal-panel modal-ornament modal-bola-4">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-pearl">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-pearl">
+            <img src="images/foto-4.jpg" alt="A cama de solteiro">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>A cama de solteiro</span></h2>
+        <p>Cada fim de semana juntos me fazia sentir mais leve e mais em casa ao seu lado. E pensar que a gente dormia espremido numa cama de solteiro… e mesmo assim você escolheu ficar comigo.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-3" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">4 / 14</span>
+        <label for="modal-bola-5" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 5 -->
+    <section class="modal-panel modal-ornament modal-bola-5">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-plum">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-plum">
+            <img src="images/foto-5.jpg" alt="Noite no parque" class="pos-low">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Noite no parque</span></h2>
+        <p>Luzes da roda-gigante atrás, o seu sorriso colado no meu e a sensação boa de que qualquer rolê simples vira um dos meus dias favoritos quando estou com você.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-4" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">5 / 14</span>
+        <label for="modal-bola-6" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 6 -->
+    <section class="modal-panel modal-ornament modal-bola-6">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-emerald">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-emerald">
+            <img src="images/foto-6.jpg" alt="Seu cuidado comigo">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Seu cuidado comigo</span></h2>
+        <p>Você concentrada arrumando até a minha sobrancelha e eu entregue nas suas mãos. Amo esse seu jeito carinhoso de cuidar de mim em cada detalhe.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-5" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">6 / 14</span>
+        <label for="modal-bola-7" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 7 -->
+    <section class="modal-panel modal-ornament modal-bola-7">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-gold">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-gold">
+            <img src="images/foto-7.jpg" alt="Limpeza de pele" class="pos-limpeza">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Limpeza de pele</span></h2>
+        <p>Amo quando você cuida de mim — mesmo quando eu estou quase chorando na limpeza de pele! É nessas horas que eu vejo o tamanho do seu carinho comigo.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-6" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">7 / 14</span>
+        <label for="modal-bola-8" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 8 -->
+    <section class="modal-panel modal-ornament modal-bola-8">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-crimson">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-crimson">
+            <img src="images/foto-8.jpg" alt="Spa particular">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Spa particular</span></h2>
+        <p>Os dois de máscara branca na cama, rindo à toa… quem precisa de luxo quando a melhor parte do dia é simplesmente estar do seu lado?</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-7" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">8 / 14</span>
+        <label for="modal-bola-9" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 9 -->
+    <section class="modal-panel modal-ornament modal-bola-9">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-teal">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-teal">
+            <img src="images/foto-9.jpg" alt="Pedra do Baú e cachoeira" class="pos-bau">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Pedra do Baú &amp; cachoeira</span></h2>
+        <p>Eu tinha um medo enorme de dirigir, mas por você peguei a estrada! Nossa viagem para a Pedra do Baú, a trilha, a cachoeira e cada risada pelo caminho só confirmaram que quero você sempre comigo.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-8" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">9 / 14</span>
+        <label for="modal-bola-10" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 10 -->
+    <section class="modal-panel modal-ornament modal-bola-10">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-copper">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-copper">
+            <img src="images/foto-10.jpg" alt="Primeira banheira" class="pos-banheira">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Primeira banheira</span></h2>
+        <p>Nossa primeira banheira juntos, pétalas, velas e zero pressa, só curtindo a companhia um do outro. Amo o jeito como tudo com a gente acontece tão naturalmente.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-9" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">10 / 14</span>
+        <label for="modal-bola-11" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 11 -->
+    <section class="modal-panel modal-ornament modal-bola-11">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-indigo">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-indigo">
+            <img src="images/foto-11.jpg" alt="O pedido de namoro" class="pos-top">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>O pedido de namoro</span></h2>
+        <p>Preparei o “Quer namorar comigo?” com todo carinho na viagem… e você simplesmente não percebeu na hora! Foi a nossa cara: engraçado, verdadeiro e inesquecível.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-10" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">11 / 14</span>
+        <label for="modal-bola-12" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 12 -->
+    <section class="modal-panel modal-ornament modal-bola-12">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-rosegold">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-rosegold">
+            <img src="images/foto-12.jpg" alt="Campos do Jordão" class="pos-low">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Campos do Jordão</span></h2>
+        <p>Nossa viagem para Campos do Jordão foi especial demais: descemos de trenó, andamos de teleférico e colecionamos mais um monte de risadas. É muito bom viver momentos assim ao seu lado.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-11" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">12 / 14</span>
+        <label for="modal-bola-13" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 13 -->
+    <section class="modal-panel modal-ornament modal-bola-13">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-forest">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-forest">
+            <img src="images/foto-13.jpg" alt="Nosso lugar" class="pos-low">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>Nosso lugar</span></h2>
+        <p>Graças a você eu evoluí tanto como pessoa. Não importa onde a gente esteja, quando encosto a cabeça na sua o mundo desacelera e tudo fica leve.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-12" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">13 / 14</span>
+        <label for="modal-bola-14" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!-- Bola 14 -->
+    <section class="modal-panel modal-ornament modal-bola-14">
+      <div class="ornament-stage">
+        <div class="ornament-string" aria-hidden="true"></div>
+        <div class="ornament-cap" aria-hidden="true"></div>
+        <div class="ornament-flipper">
+          <div class="ornament-face ornament-front f-berry">
+            <span class="front-gloss"></span>
+          </div>
+          <div class="ornament-face ornament-back rim-berry">
+            <img src="images/foto-14.jpg" alt="O seu sorriso" class="pos-top">
+          </div>
+        </div>
+      </div>
+      <div class="ornament-caption">
+        <h2 class="ornament-title"><span>O seu sorriso</span></h2>
+        <p>Esse sorriso iluminado no meio das luzes de Natal é o meu presente favorito deste ano. Sou grato todos os dias por te ter na minha vida, amor.</p>
+      </div>
+      <nav class="ornament-nav" aria-label="Navegar entre lembranças">
+        <label for="modal-bola-13" class="nav-arrow" title="Anterior">‹</label>
+        <span class="nav-count">14 / 14</span>
+        <label for="modal-bola-1" class="nav-arrow" title="Próxima">›</label>
+      </nav>
+    </section>
+
+    <!--
+      =======================================================================
+      MODAIS DOS 3 PRESENTES DIVERTIDOS (envelope verde → cartão emoldurado)
+      =======================================================================
+    -->
+
+    <!-- Presente 1: 2 ingressos de cinema -->
+    <section class="modal-panel modal-vale modal-vale-1">
+      <div class="vale-envelope-intro" aria-hidden="true">
+        <div class="env-back"></div>
+        <div class="env-flap"></div>
+        <div class="env-card-peek">
+          <span class="peek-date">✦ NATAL DE 2026 ✦</span>
+          <span class="peek-vale">Presente</span>
+        </div>
+        <div class="env-front">
+          <span class="env-script">Para Bianca</span>
+        </div>
+      </div>
+
+      <article class="vale-card">
+        <div class="vale-inner-border">
+          <p class="vale-kicker">✦ NATAL DE 2026 ✦</p>
+          <h2 class="vale-heading">Presente</h2>
+          <svg class="vale-swoosh" viewBox="0 0 180 14" aria-hidden="true">
+            <path d="M8,9 Q90,1 172,8" fill="none" stroke="#a63640" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <p class="vale-subtitle">Com muito carinho, você ganhou</p>
+          <div class="vale-photo-frame is-svg-art">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Dois ingressos de cinema com pipoca">
+              <!-- Sombras suaves -->
+              <ellipse cx="155" cy="176" rx="112" ry="10" fill="#cbbda9" opacity="0.45"/>
+              <!-- Estrelinhas decorativas -->
+              <path d="M36,42 L39,50 L47,50 L41,55 L43,63 L36,58 L29,63 L31,55 L25,50 L33,50 Z" fill="#e5be63" opacity="0.85"/>
+              <circle cx="282" cy="40" r="3.5" fill="#d6a84a" opacity="0.75"/>
+              <circle cx="62" cy="154" r="2.8" fill="#c2505a" opacity="0.65"/>
+              <circle cx="290" cy="138" r="2.5" fill="#c2505a" opacity="0.55"/>
+
+              <!-- Ingresso de trás (dourado antigo) -->
+              <g transform="translate(132,90) rotate(-11)">
+                <path d="M-86,-42 H86 V-12 A10,10 0 0 0 86,12 V42 H-86 V12 A10,10 0 0 0 -86,-12 Z" fill="#edd59e" stroke="#b98e3d" stroke-width="2"/>
+                <rect x="-74" y="-31" width="148" height="62" rx="3" fill="none" stroke="#b98e3d" stroke-width="1" stroke-dasharray="3 2" opacity="0.85"/>
+                <line x1="42" y1="-31" x2="42" y2="31" stroke="#b98e3d" stroke-width="1.2" stroke-dasharray="4 3"/>
+                <text x="-17" y="-6" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="14" font-weight="600" letter-spacing="2.2" fill="#7c5619">CINEMA</text>
+                <text x="-17" y="14" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="12" fill="#8b6528">Admita Um</text>
+                <text x="61" y="5" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="12" font-weight="600" fill="#7c5619">N° 01</text>
+              </g>
+
+              <!-- Ingresso da frente (vermelho carmim vintage) -->
+              <g transform="translate(144,112) rotate(6)">
+                <path d="M-88,-44 H88 V-13 A11,11 0 0 0 88,13 V44 H-88 V13 A11,11 0 0 0 -88,-13 Z" fill="#9e2a36" stroke="#701a23" stroke-width="2"/>
+                <rect x="-76" y="-33" width="152" height="66" rx="3" fill="none" stroke="#f2d593" stroke-width="1.2" opacity="0.9"/>
+                <line x1="40" y1="-33" x2="40" y2="33" stroke="#f2d593" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.85"/>
+                <text x="-18" y="-8" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600" letter-spacing="2.5" fill="#fff3d6">CINEMA</text>
+                <text x="-18" y="13" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-size="13.5" fill="#f5deb0">Sessão a dois ★</text>
+                <text x="60" y="5" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="12" font-weight="600" fill="#fff3d6">N° 02</text>
+              </g>
+
+              <!-- Balde pequenininho de pipoca separado à direita -->
+              <g transform="translate(278,128) rotate(5)">
+                <circle cx="-12" cy="-2" r="9" fill="#fdf6e7" stroke="#d8c39b" stroke-width="1"/>
+                <circle cx="0" cy="-8" r="10" fill="#fffaf0" stroke="#d8c39b" stroke-width="1"/>
+                <circle cx="12" cy="-2" r="9" fill="#f9eed6" stroke="#d8c39b" stroke-width="1"/>
+                <polygon points="-18,4 18,4 13,44 -13,44" fill="#fbf4e6" stroke="#b08e72" stroke-width="1.2"/>
+                <polygon points="-10,4 -4,4 -3,44 -7,44" fill="#a82f3c"/>
+                <polygon points="4,4 10,4 7,44 3,44" fill="#a82f3c"/>
+              </g>
+            </svg>
+          </div>
+          <h3 class="vale-title">2 ingressos de cinema</h3>
+          <p class="vale-desc">Você escolhe o filme, eu garanto a pipoca, os melhores lugares e a companhia garantida do seu lado — sem reclamar se for romance de novo.</p>
+          <div class="vale-divider"></div>
+          <div class="vale-signatures">
+            <div class="sig-col">
+              <span class="sig-label">PARA</span>
+              <span class="sig-name">Bianca</span>
+            </div>
+            <div class="sig-col">
+              <span class="sig-label">DE</span>
+              <span class="sig-name">Richard</span>
+            </div>
+          </div>
+        </div>
+        <div class="vale-footer-ribbon">RESGATE QUANDO QUISER</div>
+      </article>
+    </section>
+
+    <!-- Presente 2: Um macarrão com carne moída -->
+    <section class="modal-panel modal-vale modal-vale-2">
+      <div class="vale-envelope-intro" aria-hidden="true">
+        <div class="env-back"></div>
+        <div class="env-flap"></div>
+        <div class="env-card-peek">
+          <span class="peek-date">✦ NATAL DE 2026 ✦</span>
+          <span class="peek-vale">Presente</span>
+        </div>
+        <div class="env-front">
+          <span class="env-script">Para Bianca</span>
+        </div>
+      </div>
+
+      <article class="vale-card">
+        <div class="vale-inner-border">
+          <p class="vale-kicker">✦ NATAL DE 2026 ✦</p>
+          <h2 class="vale-heading">Presente</h2>
+          <svg class="vale-swoosh" viewBox="0 0 180 14" aria-hidden="true">
+            <path d="M8,9 Q90,1 172,8" fill="none" stroke="#a63640" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <p class="vale-subtitle">Com muito carinho, você ganhou</p>
+          <div class="vale-photo-frame">
+            <img src="images/vale-jantar.jpg" alt="Macarrão com carne moída">
+          </div>
+          <h3 class="vale-title">Um macarrão com carne moída</h3>
+          <p class="vale-desc">Um macarrão com carne moída bem caprichado, feito especialmente para você — porque o caminho do coração também passa por um prato bem servido.</p>
+          <div class="vale-divider"></div>
+          <div class="vale-signatures">
+            <div class="sig-col">
+              <span class="sig-label">PARA</span>
+              <span class="sig-name">Bianca</span>
+            </div>
+            <div class="sig-col">
+              <span class="sig-label">DE</span>
+              <span class="sig-name">Richard</span>
+            </div>
+          </div>
+        </div>
+        <div class="vale-footer-ribbon">FEITO COM MUITO AMOR</div>
+      </article>
+    </section>
+
+    <!-- Presente 3: Uma massagem -->
+    <section class="modal-panel modal-vale modal-vale-3">
+      <div class="vale-envelope-intro" aria-hidden="true">
+        <div class="env-back"></div>
+        <div class="env-flap"></div>
+        <div class="env-card-peek">
+          <span class="peek-date">✦ NATAL DE 2026 ✦</span>
+          <span class="peek-vale">Presente</span>
+        </div>
+        <div class="env-front">
+          <span class="env-script">Para Bianca</span>
+        </div>
+      </div>
+
+      <article class="vale-card">
+        <div class="vale-inner-border">
+          <p class="vale-kicker">✦ NATAL DE 2026 ✦</p>
+          <h2 class="vale-heading">Presente</h2>
+          <svg class="vale-swoosh" viewBox="0 0 180 14" aria-hidden="true">
+            <path d="M8,9 Q90,1 172,8" fill="none" stroke="#a63640" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <p class="vale-subtitle">Com muito carinho, você ganhou</p>
+          <div class="vale-photo-frame is-svg-art">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Vela aromática, toalha dobrada e folhas de lavanda para uma massagem relaxante">
+              <!-- Halo dourado suave da vela -->
+              <radialGradient id="spaGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffe7a3" stop-opacity="0.72"/>
+                <stop offset="65%" stop-color="#f7d88b" stop-opacity="0.18"/>
+                <stop offset="100%" stop-color="#f7d88b" stop-opacity="0"/>
+              </radialGradient>
+              <circle cx="152" cy="70" r="64" fill="url(#spaGlow)"/>
+
+              <!-- Sombra na mesa -->
+              <ellipse cx="160" cy="172" rx="108" ry="11" fill="#cbbda9" opacity="0.45"/>
+
+              <!-- Ramos delicados de eucalipto / lavanda -->
+              <g fill="none" stroke="#5b7d64" stroke-width="1.8" stroke-linecap="round">
+                <path d="M98,158 Q74,122 66,86"/>
+                <path d="M222,158 Q244,126 254,94"/>
+              </g>
+              <g fill="#7d9f84" opacity="0.9">
+                <ellipse cx="66" cy="96" rx="10" ry="6" transform="rotate(-35 66 96)"/>
+                <ellipse cx="82" cy="112" rx="11" ry="6" transform="rotate(25 82 112)"/>
+                <ellipse cx="76" cy="130" rx="10" ry="5.5" transform="rotate(-28 76 130)"/>
+                <ellipse cx="252" cy="104" rx="10" ry="6" transform="rotate(32 252 104)"/>
+                <ellipse cx="238" cy="122" rx="11" ry="6" transform="rotate(-25 238 122)"/>
+              </g>
+              <!-- Botõezinhos lavanda -->
+              <g fill="#b594b6" opacity="0.88">
+                <ellipse cx="255" cy="90" rx="4.5" ry="7" transform="rotate(14 255 90)"/>
+                <ellipse cx="247" cy="96" rx="3.5" ry="5.5" transform="rotate(-12 247 96)"/>
+                <ellipse cx="261" cy="98" rx="3.5" ry="5.5" transform="rotate(25 261 98)"/>
+              </g>
+
+              <!-- Toalha de linho creme dobrada -->
+              <rect x="86" y="138" width="148" height="32" rx="12" fill="#f3ebdf" stroke="#c8b8a4" stroke-width="1.5"/>
+              <path d="M94,154 H226" stroke="#d4c4b0" stroke-width="1.2"/>
+              <path d="M98,138 C108,130 212,130 222,138" fill="#faf5ed" stroke="#cbbba6" stroke-width="1.2"/>
+
+              <!-- Vela aromática de vidro âmbar/creme -->
+              <rect x="128" y="84" width="48" height="58" rx="5" fill="#fffaf0" stroke="#cbb79b" stroke-width="1.6"/>
+              <ellipse cx="152" cy="84" rx="24" ry="5" fill="#f4e6cc" stroke="#cbb79b" stroke-width="1.2"/>
+              <rect x="135" y="102" width="34" height="24" rx="2" fill="#f6efe3" stroke="#d6c2a8" stroke-width="0.9"/>
+              <text x="152" y="118" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="11.5" fill="#9b2632">Relax</text>
+              <!-- Pavio e chama suave -->
+              <line x1="152" y1="84" x2="152" y2="75" stroke="#5e4632" stroke-width="1.5"/>
+              <path d="M152,48 C161,60 160,72 152,75 C144,72 143,60 152,48 Z" fill="#f5b841"/>
+              <path d="M152,58 C156,64 156,71 152,73 C148,71 148,64 152,58 Z" fill="#fff6cf"/>
+
+              <!-- Pedrinhas lisas de spa ao lado da vela -->
+              <ellipse cx="198" cy="133" rx="20" ry="8" fill="#9d9692" stroke="#7d7672" stroke-width="1"/>
+              <ellipse cx="199" cy="122" rx="14" ry="6.5" fill="#b7afa9" stroke="#8f8782" stroke-width="1"/>
+              <ellipse cx="198" cy="113" rx="9" ry="4.5" fill="#cdc6c0" stroke="#9e9690" stroke-width="0.9"/>
+
+              <!-- Brilhinhos sutis -->
+              <path d="M104,64 L106,70 L112,72 L106,74 L104,80 L102,74 L96,72 L102,70 Z" fill="#dfb659" opacity="0.8"/>
+              <circle cx="218" cy="64" r="2.8" fill="#dfb659" opacity="0.7"/>
+            </svg>
+          </div>
+          <h3 class="vale-title">Uma massagem</h3>
+          <p class="vale-desc">Uma sessão completa de massagem relaxante feita por mim, sem pressa e sem desculpas, para você descansar e esquecer do mundo.</p>
+          <div class="vale-divider"></div>
+          <div class="vale-signatures">
+            <div class="sig-col">
+              <span class="sig-label">PARA</span>
+              <span class="sig-name">Bianca</span>
+            </div>
+            <div class="sig-col">
+              <span class="sig-label">DE</span>
+              <span class="sig-name">Richard</span>
+            </div>
+          </div>
+        </div>
+        <div class="vale-footer-ribbon">SEM DATA DE VALIDADE</div>
+      </article>
+    </section>
+
+    <!--
+      =======================================================================
+      MODAL DA ESTRELA — CONTADOR DE TEMPO JUNTOS + ENVELOPE DA CARTA
+      =======================================================================
+    -->
+    <section class="modal-panel modal-estrela">
+      <div class="modal-star-icon" aria-hidden="true">
+        <img src="images/star.png" alt="">
+      </div>
+
+      <p class="counter-lead">Nossa estrela brilha há</p>
+
+      <!-- Tempo de namoro calculado para o Natal (25/12/2026) desde 13/06/2026 -->
+      <div class="counter-grid" role="group" aria-label="Tempo juntos">
+        <div class="counter-unit">
+          <span class="counter-num">6</span>
+          <span class="counter-lbl">MESES</span>
+        </div>
+        <div class="counter-sep" aria-hidden="true"></div>
+        <div class="counter-unit">
+          <span class="counter-num">12</span>
+          <span class="counter-lbl">DIAS</span>
+        </div>
+      </div>
+
+      <div class="counter-clock-row">
+        <span class="clock-rule"></span>
+        <span class="clock-text">e contando</span>
+        <span class="clock-time" aria-label="21 horas, 14 minutos e segundos correndo">
+          21:14:<span class="seconds-window"><span class="seconds-reel">
+            <span>00</span><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span>
+            <span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span><span>17</span><span>18</span><span>19</span>
+            <span>20</span><span>21</span><span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span>
+            <span>30</span><span>31</span><span>32</span><span>33</span><span>34</span><span>35</span><span>36</span><span>37</span><span>38</span><span>39</span>
+            <span>40</span><span>41</span><span>42</span><span>43</span><span>44</span><span>45</span><span>46</span><span>47</span><span>48</span><span>49</span>
+            <span>50</span><span>51</span><span>52</span><span>53</span><span>54</span><span>55</span><span>56</span><span>57</span><span>58</span><span>59</span>
+          </span></span>
+        </span>
+        <span class="clock-rule"></span>
+      </div>
+
+      <p class="counter-since">desde 13 de junho de 2026</p>
+
+      <p class="letter-invite">Richard deixou uma carta para você</p>
+
+      <!-- Envelope de Natal clicável que abre o modal da carta -->
+      <label for="modal-carta" class="letter-envelope-trigger" title="Clique para abrir a carta de Natal">
+        <div class="airmail-frame">
+          <div class="airmail-inner">
+            <!-- Ramo de azevinho no canto superior esquerdo -->
+            <svg class="env-holly" viewBox="0 0 64 40" aria-hidden="true">
+              <path d="M12,26 Q22,12 34,20 Q22,30 12,26 Z" fill="#3a6b48"/>
+              <path d="M30,22 Q44,8 52,18 Q40,28 30,22 Z" fill="#2d573a"/>
+              <circle cx="29" cy="24" r="4.2" fill="#b42c38"/>
+              <circle cx="35" cy="20" r="3.6" fill="#c93b47"/>
+              <circle cx="34" cy="27" r="3.4" fill="#99212c"/>
+            </svg>
+            <!-- Selo postal natalino no canto superior direito -->
+            <div class="env-stamp" aria-hidden="true">
+              <span>25</span>
+              <small>DEZ</small>
+            </div>
+            <!-- Cordão vermelho e lacinho -->
+            <span class="env-twine-h" aria-hidden="true"></span>
+            <svg class="env-bow" viewBox="0 0 46 30" aria-hidden="true">
+              <path d="M23,15 C12,2 4,10 12,18 Z" fill="#b53340"/>
+              <path d="M23,15 C34,2 42,10 34,18 Z" fill="#942430"/>
+              <path d="M22,16 L15,28 M24,16 L31,28" stroke="#942430" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="23" cy="15" r="3.5" fill="#cf4552"/>
+            </svg>
+            <span class="env-recipient">Para Bianca</span>
+            <span class="env-tap-hint">Toque para ler</span>
+          </div>
+        </div>
+      </label>
+    </section>
+
+    <!--
+      =======================================================================
+      MODAL DA CARTA DE NATAL (rolável, guirlanda, capitular e polaroids)
+      =======================================================================
+    -->
+    <section class="modal-panel modal-carta">
+      <div class="letter-scroll">
+        <article class="letter-paper">
+          <div class="letter-inner-frame">
+
+            <!-- Guirlanda de pinheiro, azevinho e laço vermelho no topo -->
+            <svg class="letter-garland" viewBox="0 0 360 58" aria-hidden="true">
+              <path d="M22,20 Q100,26 180,22 Q260,26 338,20" fill="none" stroke="#85a18a" stroke-width="1.5" opacity="0.7"/>
+              <!-- Ramos delicados -->
+              <g stroke="#5d8265" stroke-width="1.4" stroke-linecap="round" opacity="0.85">
+                <path d="M55,21 L44,10 M55,21 L46,32 M78,22 L70,11 M78,22 L71,34 M106,23 L99,12 M106,23 L100,34 M136,23 L130,13 M136,23 L131,34"/>
+                <path d="M224,23 L230,13 M224,23 L229,34 M254,23 L261,12 M254,23 L260,34 M282,22 L290,11 M282,22 L289,34 M305,21 L316,10 M305,21 L314,32"/>
+              </g>
+              <!-- Azevinho esquerdo -->
+              <g transform="translate(36,16)">
+                <path d="M0,6 Q8,-6 18,4 Q8,12 0,6 Z" fill="#3a6b48"/>
+                <path d="M12,6 Q22,-4 30,6 Q20,14 12,6 Z" fill="#2b5236"/>
+                <circle cx="13" cy="9" r="3.6" fill="#b42c38"/>
+                <circle cx="18" cy="12" r="3" fill="#c93b47"/>
+                <circle cx="19" cy="6" r="2.8" fill="#99212c"/>
+              </g>
+              <!-- Azevinho direito -->
+              <g transform="translate(294,16)">
+                <path d="M30,6 Q22,-6 12,4 Q22,12 30,6 Z" fill="#3a6b48"/>
+                <path d="M18,6 Q8,-4 0,6 Q10,14 18,6 Z" fill="#2b5236"/>
+                <circle cx="17" cy="9" r="3.6" fill="#b42c38"/>
+                <circle cx="12" cy="12" r="3" fill="#c93b47"/>
+                <circle cx="11" cy="6" r="2.8" fill="#99212c"/>
+              </g>
+              <!-- Laço central vermelho em aquarela -->
+              <g transform="translate(180,22)">
+                <path d="M0,0 C-14,-14 -28,-4 -14,9 Z" fill="#b42c38"/>
+                <path d="M0,0 C14,-14 28,-4 14,9 Z" fill="#9c222e"/>
+                <path d="M-2,2 C-8,12 -14,22 -18,28 L-10,24 L-4,28 C-2,20 0,10 0,2 Z" fill="#a82734"/>
+                <path d="M2,2 C8,12 14,22 18,28 L10,24 L4,28 C2,20 0,10 0,2 Z" fill="#8f1e29"/>
+                <ellipse cx="0" cy="1" rx="5.5" ry="4.5" fill="#c93b47"/>
+              </g>
+            </svg>
+
+            <p class="letter-date">Natal de 2026</p>
+            <h2 class="letter-salutation">Bianca,</h2>
+
+            <p class="letter-body drop-cap">
+              Quem diria que em um dia de Copa, naquele 13 de junho em que o Brasil empatou de 1 a 1 com Marrocos, eu encontraria o amor da minha vida? No começo a gente nem se olhou — eu era mil vezes mais tímido —, mas bastou a conversa engrenar sobre o Carnaval, os livros que você estava lendo e as suas viagens para eu esquecer o resto do mundo. Quando criei coragem e te pedi um beijo dentro da casa da Tia Simone, eu já não queria mais sair do seu lado.
+            </p>
+
+            <!-- Polaroid 1 -->
+            <figure class="polaroid polaroid-single">
+              <img src="images/foto-1.jpg" alt="O começo de tudo — dia da Copa" class="pos-top">
+              <figcaption>o começo de tudo — 13/06/2026</figcaption>
+            </figure>
+
+            <p class="letter-body">
+              Desde aquele dia a gente nunca mais se desgrudou. Cada fim de semana juntos foi me mostrando um pouco mais de quem você é, e a cada encontro eu me sentia mais confortável, mais leve e mais feliz. Graças a você eu evoluí tanto como pessoa. E pensar que no começo a gente dormia espremido em uma cama de solteiro… e mesmo assim você me escolheu para ficar ao seu lado.
+            </p>
+
+            <!-- Dupla de Polaroids com washi tape pastel -->
+            <div class="polaroid-pair">
+              <figure class="polaroid polaroid-left">
+                <span class="washi washi-sage" aria-hidden="true"></span>
+                <img src="images/foto-9.jpg" alt="Nossa viagem à Pedra do Baú" class="pos-bau">
+              </figure>
+              <figure class="polaroid polaroid-right">
+                <span class="washi washi-pink" aria-hidden="true"></span>
+                <img src="images/foto-12.jpg" alt="Campos do Jordão — beijo sob os guarda-chuvas" class="pos-low">
+              </figure>
+            </div>
+
+            <p class="letter-body">
+              Eu tinha um medo enorme de dirigir, mas por você fui vencendo aos poucos, na prática, até conseguir pegar a estrada e viajar com o meu amor. E que viagem inesquecível foi aquela: Pedra do Baú, cachoeira, nossa primeira banheira juntos… e o pedido de namoro que eu preparei com tanto carinho e você nem percebeu na hora! E depois veio ainda a nossa viagem para Campos do Jordão, que também foi especial demais — descendo de trenó, andando de teleférico e aproveitando cada momento ao seu lado.
+            </p>
+
+            <p class="letter-body">
+              Amo o seu jeito, amo como tudo acontece tão naturalmente com a gente, e amo principalmente quando você cuida de mim — mesmo quando eu quase choro na limpeza de pele! Sou grato todos os dias por te ter na minha vida, amor. Esta árvore é o meu jeitinho de guardar as nossas lembranças: cada bola é um pedacinho da nossa história, e cada presente embaixo dela é para arrancar um sorriso seu.
+            </p>
+
+            <p class="letter-closing">
+              Com todo meu amor,<br>
+              <span class="letter-signature">Richard</span>
+            </p>
+
+            <div class="letter-back-row">
+              <label for="modal-estrela" class="letter-back-link">← Voltar para a estrela</label>
+            </div>
+
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </div><!-- /.modals -->
+
+  <!-- Música de fundo suave (único script da página, exclusivo para volume baixo e autoplay no primeiro toque) -->
+  <audio id="bg-music" src="audio/musica.m4a" loop preload="auto"></audio>
+  <script>
+    (function () {
+      var audio = document.getElementById('bg-music');
+      var btn = document.getElementById('music-toggle');
+      if (!audio || !btn) return;
+      audio.volume = 0.2;
+      var userPaused = false;
+
+      function syncUI() {
+        var playing = !audio.paused;
+        btn.classList.toggle('is-playing', playing);
+        btn.setAttribute('aria-pressed', String(playing));
+        btn.title = playing ? 'Pausar música' : 'Tocar música';
+      }
+
+      function tryPlay() {
+        if (userPaused) return;
+        var p = audio.play();
+        if (p && typeof p.then === 'function') {
+          p.then(syncUI).catch(syncUI);
+        } else {
+          syncUI();
+        }
+      }
+
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (audio.paused) {
+          userPaused = false;
+          tryPlay();
+        } else {
+          userPaused = true;
+          audio.pause();
+          syncUI();
+        }
+      });
+
+      function unlockOnce(e) {
+        if (e.target && e.target.closest && e.target.closest('#music-toggle')) return;
+        if (!userPaused && audio.paused) tryPlay();
+        document.removeEventListener('pointerdown', unlockOnce);
+        document.removeEventListener('keydown', unlockOnce);
+      }
+
+      audio.addEventListener('play', syncUI);
+      audio.addEventListener('pause', syncUI);
+      document.addEventListener('pointerdown', unlockOnce, { passive: true });
+      document.addEventListener('keydown', unlockOnce, { passive: true });
+      tryPlay();
+    })();
+  </script>
+
+</body>
+</html>
